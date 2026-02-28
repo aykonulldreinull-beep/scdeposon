@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Script Arşivi | Download Center</title>
+    <style>
+        body { background: #000; color: #00ff41; font-family: 'Courier New', monospace; display: flex; flex-direction: column; align-items: center; padding: 50px; }
+        .container { width: 100%; max-width: 600px; border: 1px solid #222; padding: 20px; box-shadow: 0 0 20px rgba(0,255,65,0.1); }
+        h1 { text-align: center; border-bottom: 1px solid #333; padding-bottom: 20px; letter-spacing: 3px; }
+        
+        /* Dosya Satırı */
+        .file-row { display: flex; justify-content: space-between; align-items: center; background: #0a0a0a; padding: 15px; margin-bottom: 10px; border: 1px solid #1a1a1a; transition: 0.3s; }
+        .file-row:hover { border-color: #00ff41; background: #111; }
+        .file-info { display: flex; flex-direction: column; }
+        .file-name { color: #fff; font-weight: bold; font-size: 1.1rem; }
+        .file-desc { color: #666; font-size: 0.8rem; margin-top: 4px; }
+
+        /* İndirme Butonu */
+        .download-btn { background: #00ff41; color: #000; text-decoration: none; padding: 8px 15px; border-radius: 3px; font-weight: bold; font-size: 13px; transition: 0.2s; }
+        .download-btn:hover { background: #fff; box-shadow: 0 0 10px #fff; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>DOWNLOADS</h1>
+
+    <div class="file-row">
+        <div class="file-info">
+            <span class="file-name">monitor.py</span>
+            <span class="file-desc">Discord bot izleme kodu</span>
+        </div>
+        <a href="monitor.py" class="download-btn" download>İNDİR</a>
+    </div>
+
+    <div class="file-row">
+        <div class="file-info">
+            <span class="file-name">work.sk</span>
+            <span class="file-desc">Minecraft köylü ticaret stok yenileme scripti</span>
+        </div>
+        <a href="work.sk" class="download-btn" download>İNDİR</a>
+    </div>
+
+</div>
+
+<p style="margin-top: 30px; color: #444; font-size: 12px;">Sistem aktif. Dosyalar tarandı.</p>
+
+</body>
+
+</html>
+

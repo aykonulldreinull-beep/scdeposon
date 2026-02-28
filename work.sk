@@ -1,0 +1,20 @@
+# --- [1] OTOMATİK YENİLEME (HER SABAH) ---
+at 06:00:
+    loop all villagers:
+        reset trades of loop-entity
+    broadcast "&6&lTİCARET &8» &eGüneş doğdu, tüm köylü stokları tazelendi!"
+
+# --- [2] MANUEL YENİLEME KOMUTU (ADMIN) ---
+command /stokyenile:
+    permission: op
+    permission message: &cBu komutu sadece adminler kullanabilir!
+    trigger:
+        loop all villagers:
+            reset trades of loop-entity
+        broadcast "&a&lBAŞARILI &8» &eAdmin müdahalesiyle tüm stoklar fulledi!"
+        
+# --- [3] EKSTRA BİLGİ (İSTEĞE BAĞLI) ---
+# Köylüye sağ tıklandığında stok bitmişse oyuncuya bilgi verir
+on rightclick on villager:
+    if target entity's trades are exhausted:
+        send "&cBu köylünün stoğu bitmiş! Sabah 06:00'yı bekle veya bir admine haber ver." to player
